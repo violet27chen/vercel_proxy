@@ -1,0 +1,16 @@
+{
+  "name": "vercel_proxy",
+  "version": "1.0.0",
+  "description": "A proxy for git, npm, pip, etc. deployed on Vercel",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js",
+    "start": "node index.js"
+  },
+  "keywords": ["proxy", "vercel", "git", "npm", "pip"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "http-proxy": "^1.18.1"
+  }
+}
